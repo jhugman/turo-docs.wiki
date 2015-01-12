@@ -4,11 +4,11 @@ We've been thinking a lot about calculators, specifically what they could be in 
 
 It might appear that calculators are a solved problem.
 
-The form and functions of the calculator have been nailed down for sometime; and because they're so well understood they're easy to write, and are generally hurried projects for platform engineers or HelloWorld++ for app developers who want to release their first apps.
+The form and functions of the calculator have been nailed down for sometime; and because they're so well understood and nailed down, not worthy of serious consideration or thought of how it can be done better.
 
-We think we can do better than that.
+We think we *can* do better.
 
-So now here goes: we're releasing a desktop calculator.
+So now here goes: we're releasing a [desktop calculator](http://turo.io).
 
 Show us your workings
 ---------------------
