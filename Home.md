@@ -8,13 +8,15 @@ The form and functions of the calculator have been nailed down for sometime; and
 
 We think we *can* do better.
 
-So now here goes: we're releasing a [desktop calculator](http://turo.io).
+So now here: we present the [Turo desktop calculator](http://turo.io).
 
 Show us your workings
 ---------------------
 It's webbased, and free-to-use. You can share your working with others by copy pasting the location.
 
-We built it with a balance of approachability and power, to allow easy things to be done by normal human beings, but also more sophisticated things for power users.
+You can save your workings by bookmarking them. You can see some examples [here](https://github.com/jhugman/turo-docs/blob/master/examples).
+
+It's built with a balance of approachability and power in mind, to allow easy things to be done by normal human beings, but also more sophisticated things for power users.
 
 In short, we built it to be simple, elegant and clever.
 
