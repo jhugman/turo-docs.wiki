@@ -2,7 +2,7 @@ At its heart, turo is really a small calculator language, written in javascript.
 
 The parser is implemented using pegjs.
 
-The language itself, is relatively stable, in that the documented parts are unlikely to change. However, it is by no means complete.
+The language itself is relatively stable, in that the documented parts are unlikely to change. However, it is by no means complete.
 
 Built in functionality
 ======================
