@@ -6,9 +6,7 @@ The language itself is relatively stable, in that the documented parts are unlik
 
 Built in functionality
 ======================
-When using any turo apps, the files in the `includes/` directory have already been included. So you have built-in units available.
-
-When using the desktop or repl interfaces, the whole language is exposed.
+When using any turo apps, the `.turo` files in the (`base-lib` directory](https://github.com/jhugman/turo-docs/tree/master/base-lib) have already been included. These give you a bunch of units and constants to use.
 
 Units
 -----
@@ -49,15 +47,29 @@ Error detection is brilliant, but error reporting is best effort at best. You ca
 ```
 Variables
 ---------
-You can define and use variables, just by starting your expression.
+You can define and use variables, just naming your expression with an equals.
 
- * constants defined: `e`, `pi` and `g`.
+```
+ >> width = 6ft + 1 inch
+... width = 6 ft + 1 inch = 6.0833333333333 ft
+```
+
+Now `width` is available as a variable to subsequent calculations. If you change the value of `width`, those calculations that used `width` will also update.
+
+Constants are defined in the same way as variables, but with the `const` keyword. 
+
+```
+>> const c = 299792458 m/s
+```
 
 Operators
 ---------
- * simple arithmetic operators
- * trigonometric functions: sin, cos, tan, asin, acos, atan. You can specify `deg` or `radian` as units.
+Operator support is fleshed out for the usual infix and prefix operators for number scalar values:
+ * simple arithmetic operators, `+`, `-`, `*`, `/` and parentheses.
+ * trigonometric and hyperbolic variants functions: `sin`, `cos`, `tan`, `asin`, `acos`, `atan`. You can specify `deg` or `radian` as units. There's also an `nth_root` but it's really ugly to type.
  * logarithms (`log` and `ln`), powers (`^`, e.g. `e^pi`, `10^3`) 
+
+Glaring omissions: `%` and `!`.
 
 Making new units
 ----------------
@@ -67,7 +79,8 @@ Units give expressions context to help us write and understand them.
 unit GBP : Currency
 unit person : People
 
-salary = 50000 GBP per person per year
+workingYear = 40 h/wk * 1 year
+salary = 50000 GBP per person / workingYear
 attendees = 5 person
 duration = 2h
 cost_of_meeting = attendees * salary * duration
