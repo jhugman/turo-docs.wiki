@@ -6,7 +6,7 @@ The `include` keyword is fairly limited at the moment.
 
 Why the name turo?
 ------------------
-Naming things is hard. In fact, they say it is the second hardest problem in Computer Science.
+Naming things is hard. So hard, in fact, it is the second hardest problem in Computer Science.
 
 Turo is named after the great man Alan Turing.
 
@@ -14,22 +14,23 @@ It is also a reminder to me that there is a balance between the approachability 
 
 But this is just like X! How dare you!
 --------------------------------------
-The project started wanting a language that supported unit calculations, because it was interesting.
+The project started as a want for a language that supported unit calculations, because it was interesting.
 
-The first interfaces was a command-line and flat-file execution.
+The first interfaces was a command-line and flat-file execution. REPL support gave way to context aware keyboards. Building out the mobile app meant building a mini IDE for a small subset of the language.
 
-At the time of building mobile interfaces, we looked at a bunch of other products, and soulver stood out.
+Unbeknownst to us, Soulver was already showing users a glimpse of what we think is the Future of Calculators.
 
-Soulver has showed us a glimpse of what we think is the future of calculators. 
+Turo and Soulver both have the same Calculator Language and simplified IDE model.
 
-We came to exactly the same conclusion coming from a completely different angle.
+If we appear to imitate Soulver, then Soulver should take that as a big compliment.
 
-But quite honestly, we think we can do better. Below the initial interface, the languages that soulver and turo implement are completely different, and different features.
+However, below the initial interface, the languages that Turo and Soulver implement are very different, and the two apps have different features.
 
-Why didn't you use Y library?
------------------------------
+
+Why didn't you use Y Math engine?
+---------------------------------
 Three reasons:
 
  * nothing did what we wanted when we started. Units is something that's tacked on to the end of a lot of things, and not very well fleshed out. Defining units in the language is something very powerful.
  * building a language from scratch gives you exquisite control over analysis tools and UI integration opportunities. Iterating the language, IDE support and context aware keyboards were all explicit design goals.
- * building a language is fun. 
+ * building a language is fun. Building IDE support is fun. 
