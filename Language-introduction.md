@@ -1,4 +1,4 @@
-At the heart of turo is really small calculator language.
+At its heart, turo is really a small calculator language, written in javascript.
 
 The parser is implemented using pegjs.
 
