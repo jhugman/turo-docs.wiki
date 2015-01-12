@@ -1,6 +1,6 @@
 **TL;DR**: Calculator apps are really interesting. We're releasing a calculator called Turo. It's awesome.
 
-We've been thinking a lot about calculators. Specifically calculator apps.
+We've been thinking a lot about calculators, specifically what they could be in a modern era.
 
 It might appear that calculators are a solved problem.
 
