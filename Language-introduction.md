@@ -6,7 +6,7 @@ The language itself is relatively stable, in that the documented parts are unlik
 
 Built in functionality
 ======================
-When using any turo apps, the `.turo` files in the (`base-lib` directory](https://github.com/jhugman/turo-docs/tree/master/base-lib) have already been included. These give you a bunch of units and constants to use.
+When using any turo apps, the `.turo` files in the [`base-lib` directory](https://github.com/jhugman/turo-docs/tree/master/base-lib) have already been included. These give you a bunch of units and constants to use.
 
 Units
 -----
