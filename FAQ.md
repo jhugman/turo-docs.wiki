@@ -1,8 +1,10 @@
 What units are defined?
 ------------------------
-All the units are defined in [turo files](https://github.com/jhugman/turo/tree/master/includes).
+All initial units are defined in [turo files](https://github.com/jhugman/turo-docs/blob/master/base-lib).
 
-The `include` keyword is fairly limited at the moment.
+You can make your own, too. The [example files](https://github.com/jhugman/turo-docs/blob/master/examples) and [language primer](https://github.com/jhugman/turo-docs/wiki/Language%20introduction) will help here.
+
+The `include` keyword is fairly limited at the moment: you can only include initial units.
 
 Why the name turo?
 ------------------
