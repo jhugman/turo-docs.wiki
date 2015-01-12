@@ -1,4 +1,4 @@
-**TL;DR**: Calculator apps are really interesting. We're releasing a calculator called Turo. It's awesome.
+**TL;DR**: Calculator apps are really interesting. [We've built a calculator called Turo. It's awesome.](http://turo.io)
 
 We've been thinking a lot about calculators, specifically what they could be in a modern era.
 
