@@ -14,7 +14,7 @@ Show us your workings
 ---------------------
 It's webbased, and free-to-use. You can share your working with others by copy pasting the location.
 
-You can save your workings by bookmarking them. You can see some examples [here](https://github.com/jhugman/turo-docs/blob/master/examples).
+You can save your workings by bookmarking them. You can see some [live examples here](Live-Examples).
 
 It's built with a balance of approachability and power in mind, to allow easy things to be done by normal human beings, but also more sophisticated things for power users.
 
