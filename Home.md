@@ -1,18 +1,27 @@
-**TL;DR**: Desktop calculators haven't received enough love recently. [We've built a calculator called Turo. It's awesome.](http://turo.io)
+**TL;DR**: Desktop calculators haven't received enough love recently. Because of that we've built a calculator called [Turo. It's awesome.](http://turo.io).
 
-We've been thinking a lot about calculators, specifically what they could be in a modern era.
+Besides, it was fun.
 
-It might appear that calculators are a solved problem.
+We thought a lot about calculators, specifically what they could be in a modern era.
 
-The form and functions of the calculator have been nailed down for sometime; and because they're so well understood and nailed down, not worthy of serious consideration or thought of how it can be done better.
+The more we thought and the more we spoke to people, we found that:
+ * everyone has their own sums and calculations that they work with on a regular basis
+ * traditional calculators do the barest minimum to help with these sums and calculations, and everyone is used it to.
+ * developers don't build better calculators because they are a solved problem. Who wants to work on a trivial problem that is already solved?
 
-We think we *can* do better.
+We think that helping people with their everyday calculations is __not__ a solved problem, and that the space between the back-of-an-envelope and an Excel spreadsheet is interesting and relatively unexplored.
 
 So now here: we present the [Turo desktop calculator](http://turo.io).
 
+Tools to help you think
+-----------------------
+ * When we work with numbers, we construct a model of the world with a series of interrelated statements. Turo understands this: variables not `M+`, `MR` and `MC`. Changing a variable causes everything that used that variable to update.
+ * Numbers in the real world are often have units (`1 mm`, `2 psi`, `3 km/s`). Turo handles all the trickiness and constants so you don't even think about it. If you calculator doesn't take of it, you do busywork instead of focusing on the numbers you're really interested in.
+ * We describe our world in words as well as numbers. Turo let's you describe your model right next to the calculations.
+
 Show us your workings
 ---------------------
-It's webbased, and free-to-use. You can share your working with others by copy pasting the location.
+It's webbased, and free-to-use. You can share your working with others by copy pasting the URL in the location bar.
 
 You can save your workings by bookmarking them. You can see some [live examples here](Live-Examples).
 
