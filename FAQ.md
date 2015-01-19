@@ -2,7 +2,7 @@ What units are defined?
 ------------------------
 All initial units are defined in [turo files](https://github.com/jhugman/turo-docs/blob/master/base-lib).
 
-You can make your own, too. The [example files](https://github.com/jhugman/turo-docs/blob/master/examples) and [language primer](https://github.com/jhugman/turo-docs/wiki/Language%20introduction) will help here.
+You can make your own, too. The [example files](https://github.com/jhugman/turo-docs/blob/master/examples) and [language primer](Language Primer) will help here.
 
 The `include` keyword is fairly limited at the moment: you can only include initial units.
 
