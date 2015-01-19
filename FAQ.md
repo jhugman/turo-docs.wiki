@@ -14,6 +14,14 @@ Turo is named after the great man Alan Turing.
 
 It is also a reminder to me that there is a balance between the approachability and power of a language: if the turo language ever becomes Turing complete, it's probably too complicated.
 
+What about 'Mobile First'?
+--------------------------
+Picking between buzzwords here: we have a native Android app in progress, and there's [a Cordova version of the app](http://play.google.com/store/apps/details?id=io.turo.app) in the Play Store now.
+
+But building that out has been slow, not least because of the design challenge of exposing a language to a small screen.
+
+Julian threw together this MVP for a desktop version in a couple of hours, and we got really excited by it.
+
 But this is just like X! How dare you!
 --------------------------------------
 The project started as a want for a language that supported unit calculations, because it was interesting.
