@@ -35,4 +35,12 @@ Three reasons:
 
  * nothing did what we wanted when we started. Units is something that's tacked on to the end of a lot of things, and not very well fleshed out. Defining units in the language is something very powerful.
  * building a language from scratch gives you exquisite control over analysis tools and UI integration opportunities. Iterating the language, IDE support and context aware keyboards were all explicit design goals.
- * building a language is fun. Building IDE support is fun. 
+ * building a language is fun. Building IDE support is fun.
+
+Contributing
+------------
+We're not yet ready to open source everything yet, though our instincts our that we'd like to open source as much as possible, as quickly as possible. 
+
+We're interested in:
+ * feedback around language design, and new features. Raised a Github issue, or leave feedback in our feedback form.
+ * units and constant definitions that we have missed. This can be as obscure as you want, but should be logically consistent with other real world units. Send a pull request on this project, or leave feedback in our feedback form.
