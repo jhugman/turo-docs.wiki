@@ -31,5 +31,5 @@ In short, we built it to be simple, elegant and clever.
 
 * [The Science Bit](We-Built-A-Language)
 * [FAQ](FAQ)
-* [Language introduction](Language introduction)
+* [Language Primer](Language Primer)
 
