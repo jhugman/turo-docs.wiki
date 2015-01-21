@@ -1,8 +1,6 @@
-**TL;DR**: Desktop calculators haven't received enough love recently. Because of that we've built a calculator called [Turo. It's awesome.](http://turo.io).
+**TL;DR**: [Turo](http://turo.io) replaces your desktop calculator. Or the back-of-an-envelope. Or maybe a quick spreadsheet.
 
-Besides, it was fun.
-
-We thought a lot about calculators, specifically what they could be in a modern era.
+We've thought a lot about calculators, and specifically what they could be in a modern era.
 
 The more we thought and the more we spoke to people, we found that:
  * everyone has their own sums and calculations that they work with on a regular basis
@@ -11,7 +9,7 @@ The more we thought and the more we spoke to people, we found that:
 
 We think that helping people with their everyday calculations is __not__ a solved problem, and that the space between the back-of-an-envelope and an Excel spreadsheet is interesting and relatively unexplored.
 
-So now here: we present a [Turo, a calculating notepad](http://turo.io).
+So now here: we present [Turo, a calculating notepad](http://turo.io).
 
 Tools to help you think
 -----------------------
