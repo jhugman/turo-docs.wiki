@@ -11,7 +11,7 @@ The more we thought and the more we spoke to people, we found that:
 
 We think that helping people with their everyday calculations is __not__ a solved problem, and that the space between the back-of-an-envelope and an Excel spreadsheet is interesting and relatively unexplored.
 
-So now here: we present the [Turo desktop calculator](http://turo.io).
+So now here: we present a [Turo, a calculating notepad](http://turo.io).
 
 Tools to help you think
 -----------------------
