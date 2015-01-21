@@ -16,7 +16,7 @@ So now here: we present a [Turo, a calculating notepad](http://turo.io).
 Tools to help you think
 -----------------------
  * When we work with numbers, we construct a model of the world with a series of interrelated statements. Turo understands this: variables not `M+`, `MR` and `MC`. Changing a variable causes everything that used that variable to update.
- * Numbers in the real world are often have units (`1 mm`, `2 psi`, `3 km/s`). Turo handles all the trickiness and constants so you don't even think about it. If you calculator doesn't take of it, you do busywork instead of focusing on the numbers you're really interested in.
+ * Numbers in the real world are often have units (`1 mm`, `2 psi`, `3 km/s`). Turo handles all the trickiness and constants so you don't need to think about it. You can focus on how fast something is going, instead of [how many meters there are in a mile](http://turo.io/#How%20fast%20can%20Usain%20Bolt%20run%3F%0A100m%20%2F%209.58s%20in%20mph%0A).
  * We describe our world in words as well as numbers. Turo let's you describe your model right next to the calculations.
 
 Show us your workings
