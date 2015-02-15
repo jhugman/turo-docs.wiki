@@ -50,5 +50,5 @@ Contributing
 We're not yet ready to open source everything yet, though our instincts our that we'd like to open source as much as possible, as quickly as possible. 
 
 We're interested in:
- * feedback around language design, and new features. Raised a Github issue, or leave feedback in our feedback form.
- * units and constant definitions that we have missed. This can be as obscure as you want, but should be logically consistent with other real world units. Send a pull request on this project, or leave feedback in our feedback form.
+ * feedback around language design, and new features. Raise a Github issue, or leave feedback in our feedback form.
+ * units and constant definitions that we have missed. This can be as obscure as you want, but should be logically consistent with other real world units. Send a pull request on this project, or leave feedback in our feedback form. Pull requests with an accompanying witty and educational example would be great.
