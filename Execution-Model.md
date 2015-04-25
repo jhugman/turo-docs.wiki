@@ -134,15 +134,21 @@ Set `EditableDocument.storage` to where documents come from.
 
 This is a singleton object that translates the string coming from the import statement into a string to be evaluated.
 
-Once the document string is evaluated, and an EditableDocument is cached here.
+Once the document string is evaluated, and an `EditableDocument` is cached here. The document will keep upto date as they are edited. (Changes to an imported document do not yet reflect on the document that it imports).
 
 This storage is used in importing documents, but should also be finding documents to edit.
 
 Scopes
 ======
-The document scope, and how it is imported, is a special case of all scopes.
+The document scope is a special case of all scopes.
 
-Many new features of turo will defining some kind of scope. It is important to have a basis for those features to be coherent especially when combinable.
+All identifier referencing conform to the scope lookup/search rules. 
+
+Scopes provide a valuable component to build on when designing and building new features, especially if those features are combinable.
+
+The implicit top-level scope of the document is called the document scope.
+
+Many new features of turo will defining some kind of scope. 
 
 Functions, for example, may have an implicit or explicit block scope, e.g.:
 
@@ -155,7 +161,7 @@ hypotenuse(adj, opp) = (
 )
 ```
 
-The scope in which `hypotenuse` is defined is said to be the parent scope of the block scope used to define it.
+The scope in which `hypotenuse` is defined is said to be the parent scope of the block scope used to define it, i.e. the document scope.
 
 A scope has access to all identifiers that its parent can access. A variable defined in a child scope does not change a variable of the same name in its parent scope.
 
@@ -183,3 +189,6 @@ pi // the correct pi
 stupid_circumference(2m) // 12 m
 ```
 
+The execution model is designed to allow each scope to be independently executed:
+* A function's block should use the same order independence execution model.
+* Changing the definition of a function should change the callers of the function.
